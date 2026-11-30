@@ -58,5 +58,35 @@
     "foto": "fotos/2026-11-30.jpg",
     "legenda_file": "legendas/2026-11-30.txt",
     "publicado": false
+  },
+  {
+    "data": "2026-12-02",
+    "dia": "Qua, 02/12",
+    "hora": "07:00",
+    "tipo": "Autoridade",
+    "tema": "Falha não é meta: até onde ir na série pra crescer sem se destruir",
+    "foto": "fotos/2026-12-02.jpg",
+    "legenda_file": "legendas/2026-12-02.txt",
+    "publicado": false
+  },
+  {
+    "data": "2026-12-04",
+    "dia": "Sex, 04/12",
+    "hora": "07:00",
+    "tipo": "Oferta",
+    "tema": "Mensal, trimestral ou semestral: escolha pelo seu histórico, não pelo preço",
+    "foto": "fotos/2026-12-04.jpg",
+    "legenda_file": "legendas/2026-12-04.txt",
+    "publicado": false
+  },
+  {
+    "data": "2026-12-07",
+    "dia": "Seg, 07/12",
+    "hora": "07:00",
+    "tipo": "Autoridade",
+    "tema": "Aquecimento que serve e aquecimento que é teatro",
+    "foto": "fotos/2026-12-07.jpg",
+    "legenda_file": "legendas/2026-12-07.txt",
+    "publicado": false
   }
 ]
