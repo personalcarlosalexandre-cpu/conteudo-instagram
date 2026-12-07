@@ -88,5 +88,35 @@
     "foto": "fotos/2026-12-07.jpg",
     "legenda_file": "legendas/2026-12-07.txt",
     "publicado": false
+  },
+  {
+    "data": "2026-12-09",
+    "dia": "Qua, 09/12",
+    "hora": "07:00",
+    "tipo": "Autoridade",
+    "tema": "Dor no dia seguinte não é recibo de bom treino",
+    "foto": "fotos/2026-12-09.jpg",
+    "legenda_file": "legendas/2026-12-09.txt",
+    "publicado": false
+  },
+  {
+    "data": "2026-12-11",
+    "dia": "Sex, 11/12",
+    "hora": "07:00",
+    "tipo": "Oferta",
+    "tema": "Treina há anos: o que a consultoria resolve que o YouTube não resolve",
+    "foto": "fotos/2026-12-11.jpg",
+    "legenda_file": "legendas/2026-12-11.txt",
+    "publicado": false
+  },
+  {
+    "data": "2026-12-14",
+    "dia": "Seg, 14/12",
+    "hora": "07:00",
+    "tipo": "Autoridade",
+    "tema": "Máquina ou peso livre: a pergunta certa antes de escolher",
+    "foto": "fotos/2026-12-14.jpg",
+    "legenda_file": "legendas/2026-12-14.txt",
+    "publicado": false
   }
 ]
