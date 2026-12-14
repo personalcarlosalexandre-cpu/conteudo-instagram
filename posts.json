@@ -118,5 +118,35 @@
     "foto": "fotos/2026-12-14.jpg",
     "legenda_file": "legendas/2026-12-14.txt",
     "publicado": false
+  },
+  {
+    "data": "2026-12-16",
+    "dia": "Qua, 16/12",
+    "hora": "07:00",
+    "tipo": "Autoridade",
+    "tema": "Proteína: o número que importa (e a histeria em volta dele)",
+    "foto": "fotos/2026-12-16.jpg",
+    "legenda_file": "legendas/2026-12-16.txt",
+    "publicado": false
+  },
+  {
+    "data": "2026-12-18",
+    "dia": "Sex, 18/12",
+    "hora": "07:00",
+    "tipo": "Oferta",
+    "tema": "As duas semanas de festa: o que eu faço com o plano do aluno",
+    "foto": "fotos/2026-12-18.jpg",
+    "legenda_file": "legendas/2026-12-18.txt",
+    "publicado": false
+  },
+  {
+    "data": "2026-12-21",
+    "dia": "Seg, 21/12",
+    "hora": "07:00",
+    "tipo": "Autoridade",
+    "tema": "O exercício que não \"pega\": conexão mente-músculo sem misticismo",
+    "foto": "fotos/2026-12-21.jpg",
+    "legenda_file": "legendas/2026-12-21.txt",
+    "publicado": false
   }
 ]
